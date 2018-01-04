@@ -1,6 +1,6 @@
 The 21st century has seen a stop for the humiliation and exclusion faced by disabled people. Worldwide disabled people have been seen as a source of humour. Nobody was really caring about how they felt or that the public support is really needed by them. Even close family members have seen throwing them to the street. This had increased the number of disabled people being homeless or turning in to beggars wandering the streets. These problems faced by disabled people worldwide have been started to be noticed by different national governments. Many schemes and programs to support these kinds of people have also come out from different governments.
 
-![](http://i66.tinypic.com/2uhtua1.jpg)
+![](http://i65.tinypic.com/5dj804.jpg)
 
 **What is wrong with the programs to support disabled people?**
 
