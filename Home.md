@@ -19,6 +19,6 @@ As mentioned earlier the NDIS is all about a life time approach where the partic
 3. Support for maintaining support from the side of friends and family
 4. Financial support
 
-**Summary **
+**Summary**
 
 So far National Disability Insurance Scheme Liverpool has been successful in delivering what the NDIS scheme actually is designed for. With the help of support workers and of course from the family and friends of the participants, they have helped a lot of disabled people in leading a normal life. If you feel like you or someone you know need the support you can find a NDIS of Liverpool provider easily by checking the official website of NDIS. There is an eligibility criterion to be met, which can also be obtained from the website. 
